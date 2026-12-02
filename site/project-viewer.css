@@ -1,0 +1,20 @@
+html{scrollbar-gutter:stable}
+body.project-viewer-open{overflow:hidden}
+.project-overlay{position:fixed;inset:0;z-index:1500;background:rgb(0 0 0 / 80%);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;justify-content:center;align-items:flex-start;padding:calc(var(--nav-height,76px) + 28px) 0 28px}
+.project-overlay[hidden]{display:none}
+.project-nav{z-index:1}
+.project-overlay .project-window{margin:0}
+.project-window{width:min(1180px,82vw);height:calc(100svh - var(--nav-height,76px) - 56px);min-height:180px;display:flex;flex-direction:column;border:1px solid #444;background:#0b0b0b;box-shadow:0 24px 100px #0007;color:#eee;padding:0;overflow:hidden}
+.project-toolbar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 20px;border-bottom:1px solid #444;background:#0c0c0ce6}
+.project-toolbar p{margin:0 0 3px;color:#aaa;font-size:11px;letter-spacing:.12em}
+.project-toolbar h1{margin:0;font:500 16px/1.4 var(--sans);letter-spacing:0}
+.project-toolbar-actions{display:flex;align-items:center;gap:20px;flex:none}
+.project-pages{font-size:11px;letter-spacing:.18em;color:#888;white-space:nowrap}
+.project-close{display:grid;place-items:center;width:36px;height:36px;flex:none;padding:0;border:0;background:transparent;color:#ccc;font:300 32px/1 var(--sans);cursor:pointer}
+.project-close:hover{color:#fff}
+.project-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#666 #111;outline-offset:-3px}
+.project-gallery{display:grid;gap:0;background:#111}
+.project-gallery img{width:100%;height:auto;display:block;margin:0}
+.project-page{min-height:100svh;padding:calc(var(--nav-height,76px) + 28px) 0 28px;background:radial-gradient(ellipse at top,#222,#050505 70%);overflow:hidden}
+.project-page .project-window{margin-inline:auto}
+@media(max-width:700px){.project-overlay{padding:calc(var(--nav-height,64px) + 16px) 0 16px}.project-window{width:92vw;height:calc(100svh - var(--nav-height,64px) - 32px)}.project-toolbar{padding:10px 12px;gap:8px}.project-toolbar h1{font-size:14px}.project-toolbar-actions{gap:8px}.project-pages{font-size:9px}.project-page{padding:calc(var(--nav-height,64px) + 16px) 0 16px}}

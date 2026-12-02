@@ -1,0 +1,43 @@
+.brand-strip {
+  overflow: hidden;
+  position: relative;
+  border-block: 1px solid #222;
+  background: #000;
+  outline-offset: -4px;
+}
+
+.brand-track {
+  display: flex;
+  width: max-content;
+  animation: brands-scroll 48s linear infinite;
+}
+
+.brand-track img {
+  display: block;
+  flex: none;
+  width: auto;
+  max-width: none;
+  height: max(52px, 3.3vw);
+}
+
+.brand-strip:is(:hover, :focus-within) .brand-track {
+  animation-play-state: paused;
+}
+
+@keyframes brands-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .brand-strip {
+    overflow-x: auto;
+  }
+
+  .brand-track {
+    animation: none;
+  }
+
+  .brand-track img[aria-hidden] {
+    display: none;
+  }
+}

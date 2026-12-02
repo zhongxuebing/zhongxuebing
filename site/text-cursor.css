@@ -1,0 +1,3 @@
+.text-cursor__layer{position:fixed;inset:0;z-index:1800;overflow:hidden;line-height:1;pointer-events:none;user-select:none;-webkit-user-select:none;color:#808080;font:600 18px/1 var(--sans)}
+.text-cursor__item{position:absolute;top:0;left:0;white-space:pre;will-change:transform,opacity}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.text-cursor__layer{display:none}}

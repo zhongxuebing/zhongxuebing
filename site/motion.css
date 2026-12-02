@@ -1,0 +1,20 @@
+/* Only transforms and bounded image masks animate; no scroll hijacking or layout tweens. */
+.motion-title-mask{display:block;overflow:hidden;padding-block:.16em;margin-block:-.16em}
+.motion-heading-word{display:inline-block;transform-origin:0 65%}
+.editorial-name>.motion-name-line{display:block;overflow:hidden;padding-block:.19em;margin-block:-.19em}
+.editorial-name .motion-name-word{display:block;transform-origin:0 75%}
+.motion-opening{position:fixed;inset:0;z-index:2000;pointer-events:none;color:#e8e8e8}
+.motion-shutter{position:absolute;left:0;width:100%;height:50.1%;background:#080808;will-change:transform}
+.motion-shutter:first-child{top:0}.motion-shutter:nth-child(2){bottom:0}
+.motion-opening-label{position:absolute;top:50%;left:5%;right:5%;transform:translateY(-50%);overflow:hidden;display:flex;justify-content:space-between;align-items:end;gap:25px;border-bottom:1px solid #ffffff25;padding-bottom:20px}
+.motion-opening-label strong{display:block;font:600 clamp(28px,5.5vw,120px)/1 var(--sans);letter-spacing:-.055em}
+.motion-opening-label small{font-size:11px;letter-spacing:.16em;white-space:nowrap}
+.motion-opening-skip{pointer-events:auto;position:absolute;right:5%;bottom:5%;padding:9px 0;border:0;border-bottom:1px solid #777;background:transparent;color:#aaa;font-size:12px;cursor:pointer}
+.motion-opening-skip:focus-visible{outline:1px solid white;outline-offset:5px}
+/* The clip viewport can move independently of the image hover transform. */
+#works .motion-image-drift{position:absolute;inset:-5% 0;transform:translateY(0)}
+#works .motion-image-drift img{height:100%;width:100%;object-fit:cover}
+.editorial-background{transform-origin:50% 50%}
+@media(max-width:700px){.motion-opening-label{display:block}.motion-opening-label small{display:block;margin-top:18px}#works .motion-image-drift{inset:0}}
+@media(prefers-reduced-motion:reduce){.motion-opening{display:none}.motion-heading-word,.motion-name-word,.motion-image-drift{transform:none!important}.motion-title-mask,.motion-name-line{overflow:visible}}
+.editorial-name{display:flex;flex-direction:column}

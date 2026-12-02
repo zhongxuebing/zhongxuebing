@@ -1,0 +1,51 @@
+/* Latest supplied layout: large outlined headings and overlapping profile card. */
+.profile-section{position:relative;isolation:isolate;grid-template-columns:minmax(0,36.2vw) minmax(0,1fr);column-gap:2.4vw;row-gap:6vw;padding:18.5vw 3.2% 9vw}
+.profile-about-title{position:absolute;top:11.6vw;left:3.2%;z-index:-1;margin:0;font:750 clamp(80px,11.4vw,360px)/.95 var(--sans);letter-spacing:-.055em;color:transparent;-webkit-text-stroke:1px #737373;white-space:nowrap;pointer-events:none}
+.profile-ticket{width:27.1vw;max-width:none;justify-self:center;z-index:1;grid-template-columns:16px minmax(0,1fr);gap:10px;padding:1.4vw;border-radius:0}
+.profile-ticket-image{aspect-ratio:.73}
+.profile-ticket img{object-fit:contain}
+.profile-ticket-label{font-size:clamp(10px,.75vw,22px);padding-right:5px}
+.profile-ticket figcaption{font-size:clamp(7px,.4vw,13px);padding-top:3px;white-space:nowrap;letter-spacing:-.025em}
+.profile-signature{font-size:clamp(32px,3.4vw,96px)}
+.profile-content{padding-top:6.9vw}
+.profile-name-panel,.profile-contact-panel,.profile-data-panel{border-color:#ffffff1f}
+.profile-name-row h3{font-size:clamp(42px,3.2vw,110px);letter-spacing:.08em}
+.profile-contacts{column-gap:clamp(18px,2vw,65px);font-size:clamp(12px,.85vw,26px)}
+.profile-label{color:#888}
+.profile-data-panel{padding-block:1.5vw 1.8vw}
+.profile-strength-note{margin-top:5.5vw;font-size:clamp(13px,.75vw,24px)}
+.profile-experience{grid-column:1/-1}
+.profile-jobs{grid-template-columns:1fr 1fr .45fr}
+.profile-duties{color:#888}
+#works .work-head{grid-template-columns:.85fr 1fr;align-items:end;gap:35px;padding-bottom:20px}
+#works .work-head h2{font:750 clamp(80px,11.4vw,360px)/.9 var(--sans);letter-spacing:-.055em;color:transparent;-webkit-text-stroke:1px #777}
+#works .category-nav{padding-bottom:4px;font-size:clamp(11px,.76vw,22px);gap:15px}
+#works .category-nav a+a::before{margin-right:15px}
+#works .category h3{justify-content:flex-start;gap:25px;padding:5.2vw 3.4% 2.2vw;font-size:clamp(24px,2.25vw,70px);letter-spacing:-.035em}
+#works .category h3 span[lang]{color:transparent;-webkit-text-stroke:1px #777;letter-spacing:-.035em}
+#works .category{padding-bottom:6vw}
+#works .card-media{aspect-ratio:.635}
+body>footer.contact{padding:clamp(70px,7vw,200px) 0;border-color:#555}
+.contact .wrap{width:93.6%;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:3vw;align-items:center}
+.contact .wrap>div:first-child{position:relative;min-width:0}
+.contact h2{font:750 clamp(55px,10vw,300px)/.95 var(--sans);letter-spacing:-.055em;color:transparent;-webkit-text-stroke:1px #777;white-space:nowrap}
+.contact .wrap>div:first-child>p{position:absolute;left:8px;top:50%;transform:translateY(-50%);margin:0;font-size:clamp(11px,.75vw,22px);letter-spacing:.5em;color:#aaa}
+.contact dl div{grid-template-columns:3.5em minmax(0,1fr);gap:15px;padding:12px 0;border-color:#ffffff12}
+.contact dt,.contact dd{font-size:clamp(13px,1.1vw,28px);font-weight:400;color:#aaa}
+.contact a{text-decoration:none}.contact a:hover{text-decoration:underline}
+.contact .copy{font-size:11px;margin:5px 0 0 8px}
+@media(max-width:1100px){.profile-contacts{display:flex;gap:8px 18px}.profile-stats{min-width:0}.profile-ticket figcaption{white-space:normal}.profile-jobs{grid-template-columns:1fr 1fr}.profile-jobs li:last-child{grid-column:1/-1}#works .work-head{grid-template-columns:1fr}#works .category-nav{justify-content:flex-start;flex-wrap:wrap}.contact .wrap{grid-template-columns:1fr}.contact .wrap>div:last-child{max-width:650px;width:100%;justify-self:end}.contact h2{font-size:13vw}}
+@media(max-width:700px){.profile-section{grid-template-columns:1fr;gap:40px;padding:120px 22px 70px}.profile-about-title{top:40px;left:22px;font-size:clamp(48px,13vw,90px);z-index:-1}.profile-ticket{width:min(85%,350px);padding:18px;grid-template-columns:20px minmax(0,1fr);gap:8px}.profile-ticket figcaption{font-size:8px}.profile-content{padding-top:0}.profile-name-row h3{font-size:46px}.profile-data-panel{padding-block:24px 30px}.profile-strength-note{margin-top:30px;font-size:14px}.profile-jobs{grid-template-columns:1fr;gap:30px}.profile-jobs li:last-child{grid-column:auto}#works .work-head h2{font-size:clamp(70px,17vw,120px)}#works .category h3{flex-wrap:wrap;gap:8px 16px;font-size:clamp(21px,5.5vw,32px);padding:35px 18px 20px}#works .category h3 span[lang]{text-align:left;font-size:.85em}#works .category{padding-bottom:60px}.contact .wrap{width:calc(100% - 44px);gap:28px}.contact h2{font-size:13vw}.contact .wrap>div:first-child>p{position:static;transform:none;margin-top:20px;letter-spacing:.15em;font-size:12px}.contact dt,.contact dd{font-size:14px}}
+/* Updated personal data and award badges from the November 24 layout. */
+.profile-name-panel{border-top:0;padding-top:1.1vw}
+.profile-name-row h3{letter-spacing:.1em}
+.profile-data-panel{padding-bottom:2vw}
+.profile-stat dt{color:#aaa}
+.profile-stat dd{color:#999}
+.profile-awards{display:flex;flex-wrap:wrap;align-items:start;gap:14px 24px;max-width:850px;margin:2.9vw 0 0;padding:0;list-style:none}
+.profile-awards li{max-width:100%;border:1px solid #ffffff28;border-radius:999px;padding:7px 14px;color:#aaa;font-size:clamp(12px,.73vw,20px);font-weight:400;line-height:1.6;overflow-wrap:anywhere}
+.profile-awards li span{white-space:nowrap;margin-left:.3em}
+.profile-awards li:nth-child(3){flex-basis:auto}
+.profile-awards li:last-child{margin-right:45%}
+@media(max-width:1100px){.profile-awards{gap:10px;margin-top:28px}.profile-awards li:last-child{margin-right:0}}
+@media(max-width:700px){.profile-name-panel{padding-top:0}.profile-data-panel{padding-bottom:30px}.profile-awards{margin-top:28px;gap:12px}.profile-awards li{font-size:12px;padding:8px 12px;border-radius:20px}.profile-awards li:last-child{margin-right:0}}
